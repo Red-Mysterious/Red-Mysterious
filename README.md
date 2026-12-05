@@ -1,4 +1,4 @@
-## Hi, I'm Redgy 👋
+## Hi, I'm Red 👋
 
 Founder in Massachusetts building software for real estate investors and creators.
 
